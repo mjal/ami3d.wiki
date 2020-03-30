@@ -1,6 +1,8 @@
 Enter your query and press enter to search.
+
 By default it will redirect you to google.com
-But you can use the following bangs (similar to [duckduckgo](https://www.duckduckgo.com)) :
+
+You add the following words to change the search engine :
 - !ddg for duckduckgo
 - !yt for youtube
 - !sc for soundcloud
